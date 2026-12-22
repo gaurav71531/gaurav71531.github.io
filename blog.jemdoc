@@ -1,0 +1,40 @@
+# jemdoc: menu{MENU}{blog.html}
+= Blog
+
+~~~
+{}{raw}
+<div class="blog-post">
+<div class="blog-title"><a href="https://kiro.dev/blog/small-decision-models/">Training small decision models you can trust</a></div>
+<div class="blog-date">December 16, 2026 &middot; Kiro Blog</div>
+<p> Training small models that make critical decisions in a product poses its own challenges. Chief among them, can we trust their output? We used calibration, and we also focussed on "tells and quirks" a model may learn to score high accuracy on evals. Along the way we found longer training runs diverging due to logits blow-up, which we fixed with Q-K norm. I hope folks also enjoy the lessons learned in the post to avoid making the same mistakes.
+<a href="https://kiro.dev/blog/small-decision-models/">[read more]</a></p>
+</div>
+
+<div class="blog-post">
+<div class="blog-title"><a href="https://www.amazon.science/blog/bridging-intent-and-execution-in-agentic-systems">Bridging intent and execution in agentic systems</a></div>
+<div class="blog-date">June 8, 2026 &middot; Amazon Science Blog</div>
+<p>How well an agent performs depends on the gap between what the model intends and what the harness actually executes. Shrinking that gap, with no task-specific tuning, improves results on repository-patching and terminal benchmarks. We introduce Simple Strands Agent (SSA), an open-source single-agent harness that gives consistent gains across models.
+<a href="https://www.amazon.science/blog/bridging-intent-and-execution-in-agentic-systems">[read more]</a></p>
+</div>
+
+<div class="blog-post">
+<div class="blog-title"><a href="https://aws.amazon.com/blogs/machine-learning/frugality-meets-accuracy-cost-efficient-training-of-gpt-neox-and-pythia-models-with-aws-trainium/">Frugality meets Accuracy: Cost-efficient training of GPT NeoX and Pythia models with AWS Trainium</a></div>
+<div class="blog-date">December 12, 2023 &middot; AWS Machine Learning Blog</div>
+<p>A walkthrough of pre-training and fine-tuning EleutherAI's GPT NeoX (20B) and Pythia (6.9B) models on AWS Trainium (Trn1) instances with the Neuron NeMo library. Training reaches about 3.2M tokens per dollar for the 20B model, with training loss and gradient-norm trajectories that track GPU training run with the same hyperparameters.
+<a href="https://aws.amazon.com/blogs/machine-learning/frugality-meets-accuracy-cost-efficient-training-of-gpt-neox-and-pythia-models-with-aws-trainium/">[read more]</a></p>
+</div>
+
+<div class="blog-post">
+<div class="blog-title"><a href="https://www.amazon.science/blog/physics-constrained-machine-learning-for-scientific-computing">Physics-constrained machine learning for scientific computing</a></div>
+<div class="blog-date">May 16, 2023 &middot; Amazon Science Blog</div>
+<p>Deep-learning models trained to solve partial differential equations can produce solutions that break basic physics, such as failing to conserve mass or energy or violating boundary conditions. This post covers our ICML 2023 and ICLR 2023 papers, which borrow ideas from finite-volume methods and adapt neural operators so that predictions respect conservation laws and boundary conditions.
+<a href="https://www.amazon.science/blog/physics-constrained-machine-learning-for-scientific-computing">[read more]</a></p>
+</div>
+
+<div class="blog-post">
+<div class="blog-title"><a href="https://aws.amazon.com/blogs/machine-learning/generate-cold-start-forecasts-for-products-with-no-historical-data-using-amazon-forecast-now-up-to-45-more-accurate/">Generate cold start forecasts for products with no historical data using Amazon Forecast, now up to 45% more accurate</a></div>
+<div class="blog-date">November 21, 2022 &middot; AWS Machine Learning Blog</div>
+<p>Cold-start forecasting means predicting demand for new products that have no sales history. Amazon Forecast's new approach uses item metadata to find the existing products most similar to each new one and learns from that subset, producing forecasts up to 45% more accurate than before.
+<a href="https://aws.amazon.com/blogs/machine-learning/generate-cold-start-forecasts-for-products-with-no-historical-data-using-amazon-forecast-now-up-to-45-more-accurate/">[read more]</a></p>
+</div>
+~~~

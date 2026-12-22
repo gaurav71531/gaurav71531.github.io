@@ -444,3 +444,22 @@ a.bh:hover{
 tabBio{
 	padding-left: 15em;
 }
+/* Blog page */
+div.blog-post {
+	margin-bottom: 1.8em;
+	max-width: 46em;
+}
+div.blog-title {
+	font-size: 1.2em;
+	font-weight: bold;
+	margin-bottom: 0.15em;
+}
+div.blog-date {
+	font-size: 0.8em;
+	color: #888888;
+	margin-bottom: 0.5em;
+}
+div.blog-post p {
+	margin-top: 0;
+	line-height: 1.45em;
+}
