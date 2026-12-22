@@ -22,7 +22,7 @@ PhD, University of Southern California \n
 - Dissecting model behavior through agent trajectories by projecting agent code-states into a solution space
 ~~~
 {}{img_left}{pics/agentTraj.png}{alt text}{250px}{147px}{}
-/Gaurav Gupta/, Vatshank Chaturvedi, Jun Huan, and Anoop Deoras\n
+/Gaurav Gupta/, Vatshank Chaturvedi, Sudipta Sengupta, Jun Huan, and Anoop Deoras\n
 *Dissecting model behavior through agent trajectories*\n
 arXiv preprint, 2026\n
 [https://arxiv.org/abs/2606.17454 \[arXiv]] [https://github.com/strands-labs/benchmark-harnesses \[code]] [https://www.amazon.science/blog/bridging-intent-and-execution-in-agentic-systems \[blog]]\n
@@ -52,13 +52,33 @@ December 2021. *Spotlight*\n
 
 == Publications
 
-- /Gaurav Gupta/, Vatshank Chaturvedi, Jun Huan, and Anoop Deoras \n
+- Varun Yerram, /Gaurav Gupta/, Jerry Kong, Abhijeet Awasthi, Luke Huan, and Narayanan Sadagopan \n
+*Learned Hindsight Credit Assignment for Long-Horizon LLM Agents* [https://arxiv.org/abs/2612.09361 \[arXiv]]\n
+arXiv preprint, 2026
+
+- /Gaurav Gupta/, Vatshank Chaturvedi, Sudipta Sengupta, Jun Huan, and Anoop Deoras \n
 *Dissecting model behavior through agent trajectories* [https://arxiv.org/abs/2606.17454 \[arXiv]] [https://github.com/strands-labs/benchmark-harnesses \[code]]\n
 arXiv preprint, 2026
+
+- Yating Wu, Yuhao Zhang, Sayan Ghosh, Sourya Basu, Anoop Deoras, Jun Huan, and /Gaurav Gupta/ \n
+*ContextWeaver: Selective and Dependency-Structured Memory Construction for LLM Agents* [https://arxiv.org/abs/2604.23069 \[arXiv]]\n
+arXiv preprint, 2026
+
+- Matthias Karlbauer, Danielle C. Maddix, Abdul Fatir Ansari, Boran Han, /Gaurav Gupta/, Yuyang Wang, Andrew Stuart, and Michael W. Mahoney \n
+*Comparing and Contrasting Deep Learning Weather Prediction Backbones on Navier-Stokes and Atmospheric Dynamics* [https://doi.org/10.1080/26941899.2026.2638055 \[link]]\n
+Data Science in Science, vol. 5, no. 1, 2026.
+
+- Vijay Lingam, Behrooz Omidvar-Tehrani, Sujay Sanghavi, /Gaurav Gupta/, Sayan Ghosh, Linbo Liu, Jun Huan, and Anoop Deoras \n
+*Enhancing Language Model Agents using Diversity of Thoughts* [https://openreview.net/forum?id=ZsP3YbYeE9 \[link]]\n
+in ICLR: 13th International Conference on Learning Representations, April 2025.
 
 - Haozheng Fan, Hao Zhou, Guangtai Huang, Parameswaran Raman, Xinwei Fu, /Gaurav Gupta/, Dhananjay Ram, Yida Wang, Jun Huan \n
 *HLAT: High-quality Large Language Model Pre-trained on AWS Trainium* [https://arxiv.org/abs/2404.10630 \[arXiv]]\n
 in 2024 IEEE International Conference on Big Data, Dec 2024.
+
+- Hao Ding, Ziwei Fan, Ingo Guehring, /Gaurav Gupta/, Wooseok Ha, Jun Huan, Linbo Liu, Behrooz Omidvar-Tehrani, Shiqi Wang, and Hao Zhou \n
+*Reasoning and Planning with Large Language Models in Code Development* [https://doi.org/10.1145/3637528.3671452 \[link]]\n
+in KDD: 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining, pp. 6480-6490, Aug 2024.
 
 - Tao Yu, /Gaurav Gupta/, Karthick Gopalswamy, Amith Mamidala, Hao Zhou, Jeffrey Huynh, Youngsuk Park, Ron Diamant, Anoop Deoras, and Jun Huan \n
 *Collage: Light-Weight Low-Precision Strategy for LLM Training* [https://arxiv.org/abs/2405.03637 \[arXiv]]\n
@@ -67,6 +87,10 @@ in ICML: 41th International Conference on Machine Learning, July 2024.
 - S. Chandra Mouli, Danielle C. Maddix, Shima Alizadeh, /Gaurav Gupta/, Andrew Stuart, Michael W. Mahoney, and Yuyang Wang \n
 *Using Uncertainty Quantification to Characterize and Improve Out-of-Domain Learning for PDEs* [https://arxiv.org/abs/2403.10642 \[arXiv]]\n
 in ICML: 41th International Conference on Machine Learning, July 2024.
+
+- Xiongye Xiao, Gengshuo Liu, /Gaurav Gupta/, Defu Cao, Shixuan Li, Yaxing Li, Tianqing Fang, Mingxi Cheng, and [https://cps.usc.edu Paul Bogdan] \n
+*Neuro-Inspired Information-Theoretic Hierarchical Perception for Multimodal Learning* [https://arxiv.org/abs/2404.09403 \[arXiv]]\n
+in ICLR: 12th International Conference on Learning Representations, May 2024.
 
 - Chenzhong Yin, Mihai Udrescu, /Gaurav Gupta/, Mingxi Cheng, Andrei Lihu, Lucretia Udrescu, [https://cps.usc.edu Paul Bogdan], David M. Mannino, and Stefan Mihaicuta \n
 *Fractional Dynamics Foster Deep Learning of COPD Stage Prediction* [https://onlinelibrary.wiley.com/share/XPRZASCNUS6XDF7PZFCP?target=10.1002/advs.202203485 \[link]] \n
